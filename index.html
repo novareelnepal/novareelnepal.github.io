@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nova Reel — Premium reels for your business, no shoot needed</title>
-<meta name="description" content="Nova Reel is a one-person studio in Nepal making premium AI reels, client-footage editing, posters and content for small businesses — no camera shoot, no model. Sample first, written prices, AI label on.">
+<meta name="description" content="Nova Reel is a one-person studio in Nepal making films, editing, design, branding, websites and premium AI reels, client-footage editing, posters and content for small businesses — no camera shoot, no model. Sample first, written prices, AI label on.">
 <meta property="og:title" content="Nova Reel — Reels for your business, no shoot needed">
 <meta property="og:description" content="Tapai ko pasal, tapai ko reel — shoot bina. Premium reels and editing from Nepal, for businesses everywhere. Sample first.">
 <meta property="og:type" content="website">
@@ -89,12 +89,38 @@ footer{border-top:1px solid var(--line);padding:46px 0 58px;text-align:center;co
 footer .b{font-family:var(--serif);letter-spacing:.3em;color:var(--cream);font-size:13px}
 footer p{margin-top:13px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* v3 classic 3D luxury */
+body{background:radial-gradient(900px 520px at 82% -80px,rgba(198,160,84,.16),transparent 62%),radial-gradient(700px 500px at -10% 38%,rgba(198,160,84,.07),transparent 60%),var(--black)}
+.hero{perspective:1400px}
+.film{transform-style:preserve-3d}
+.film .frame{position:relative;transform:rotateY(-7deg) rotateX(2deg);box-shadow:28px 38px 70px rgba(0,0,0,.72),0 0 0 1px rgba(226,196,124,.25),-14px 0 34px rgba(198,160,84,.12);background:linear-gradient(145deg,#1B1712,#0E0C0A 55%,#191410);border-radius:22px;padding:12px}
+.film .frame:before{content:"";position:absolute;inset:5px;border:1px solid rgba(226,196,124,.35);border-radius:18px;pointer-events:none}
+.film .frame:after{content:"";position:absolute;top:8px;left:50%;transform:translateX(-50%);width:64px;height:5px;border-radius:99px;background:#2A241B}
+.film video{border-radius:14px}
+.grid,.samples{perspective:1200px}
+.card,.sample{transform-style:preserve-3d;transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s,border-color .45s;box-shadow:0 14px 34px rgba(0,0,0,.38);background:linear-gradient(155deg,#181410,#12100E 58%,#16120E)}
+@media(hover:hover) and (pointer:fine){.card:hover,.sample:hover{transform:translateY(-7px) rotateX(2.2deg) rotateY(-2.2deg);border-color:rgba(226,196,124,.5);box-shadow:18px 28px 55px rgba(0,0,0,.62),0 0 34px rgba(198,160,84,.10)}.btn:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(198,160,84,.22)}}
+.btn{transition:.3s}
+h2{letter-spacing:.01em}.kicker{display:flex;align-items:center;gap:14px}.kicker:after{content:"";height:1px;width:64px;background:linear-gradient(90deg,var(--gold),transparent)}
+.contact .kicker{justify-content:center}.contact .kicker:after{display:none}
+.menu li{font-size:15px}.menu li span{color:var(--muted);display:block;font-size:13.5px;line-height:1.55;margin-top:2px}
+.socials{display:flex;gap:11px;flex-wrap:wrap;align-items:center}
+.soc{width:42px;height:42px;border:1px solid var(--dGold);border-radius:50%;display:inline-flex;align-items:center;justify-content:center;color:var(--lgold);text-decoration:none;font-family:var(--serif);font-size:15px;background:linear-gradient(145deg,#1A1611,#100E0C);box-shadow:0 8px 18px rgba(0,0,0,.45),inset 0 1px 0 rgba(246,239,226,.12);transition:.3s}
+.soc:hover{transform:translateY(-3px);border-color:var(--lgold)}
+.soc svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7}
+.handles{display:grid;gap:10px;max-width:760px;margin:34px auto 0;text-align:left}
+@media(min-width:680px){.handles{grid-template-columns:1fr 1fr}}
+.handle{display:flex;gap:13px;align-items:center;border:1px solid var(--line);padding:13px 16px;color:var(--dim);text-decoration:none;background:rgba(20,18,16,.72)}
+.handle strong{color:var(--cream);display:block;font-size:14.5px;line-height:1.35}.handle small{color:var(--muted);font-size:12.5px}
+.head-soc .soc{width:34px;height:34px;font-size:13px}@media(max-width:1080px){.head-soc{display:none}}@media(max-width:700px){.film .frame{transform:rotateY(-3deg)}.card:hover{transform:none}nav{gap:12px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.film .frame,.card,.sample{transform:none!important}}
+
 </style>
 </head>
 <body>
 <header><div class="wrap bar">
 <a class="brand" href="#top"><img src="assets/logo.png" alt="">NOVA REEL</a>
-<nav aria-label="Main"><a href="#work">Work</a><a href="#niches">Who we help</a><a href="#samples">Sample</a><a href="#prices">Prices</a><a href="#how">How</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
+<nav aria-label="Main"><a href="#work">Work</a><a href="#services">Services</a><a href="#niches">Who we help</a><a href="#samples">Sample</a><a href="#prices">Prices</a><a href="#how">How</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav><div class="socials head-soc"><a class="soc" aria-label="Facebook" href="https://www.facebook.com/profile.php?id=61597169623045">f</a><a class="soc" aria-label="Instagram" href="https://www.instagram.com/novareel.nepal/">◎</a><a class="soc" aria-label="Telegram" href="https://t.me/novareelnepal">➤</a><a class="soc" aria-label="Email" href="mailto:novareelaistudio@gmail.com">✉</a></div>
 </div></header>
 <main id="top">
 <div class="wrap hero">
@@ -109,7 +135,7 @@ footer p{margin-top:13px}
 </div>
 <figure class="film">
 <div class="frame"><video controls playsinline preload="none" poster="assets/hero-poster.jpg" src="assets/nova-reel-hero-sample.mp4" aria-label="Nova Reel restaurant sample film, 14 seconds"></video></div>
-<figcaption>Our own restaurant sample — not a client, not their food. Yours would be built around your name, your dishes and your photos.<br>Music: “Windswept” Kevin MacLeod (incompetech.com), <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons BY 4.0</a>, trimmed and faded.</figcaption>
+<figcaption>Our own restaurant sample — not a client, not their food. Yours would be built around your name, your dishes and your photos.<br><a href="https://www.facebook.com/reel/2452211462190064/" target="_blank" rel="noopener">Watch it live on Facebook ✦</a><br>Music: “Windswept” Kevin MacLeod (incompetech.com), <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons BY 4.0</a>, trimmed and faded.</figcaption>
 </figure>
 </div>
 
@@ -127,6 +153,18 @@ footer p{margin-top:13px}
 <div class="honest"><h3>What we do not do</h3><p>No real camera shoot or model. No promise of sales, views or followers — nobody honest can promise that. No fake reviews, fake clients or bought followers. A blurry video does not become 4K, and trending songs are not safe for a business, so our music is licence-clean with its credit kept.</p></div>
 </div></section>
 
+
+<section id="services"><div class="wrap">
+<p class="kicker">Complete services · worldwide</p><h2>Everything we can make for you</h2>
+<p class="sub">One small job or your whole month of content. If it is listed here, we make it ourselves — sample first where a sample helps, price and date in writing before work begins.</p>
+<div class="grid c2">
+<article class="card menu"><p class="en">01 · Films & reels</p><h3>No shoot, still a film</h3><ul><li><strong>AI reels, no shoot needed</strong><span>Premium vertical films from your name, offers and photos.</span></li><li><strong>Restaurant & café films</strong><span>The dish, the steam, the room — our locked sample standard.</span></li><li><strong>Product reels</strong><span>One product, styled like a campaign, price and offer clear.</span></li><li><strong>Offer & launch reels</strong><span>Openings, new menus, new arrivals, first-week offers.</span></li><li><strong>Christmas, New Year & festival campaigns</strong><span>Reels and posters in one considered set, your dates first.</span></li><li><strong>Before / after films</strong><span>Detailing, salons, gyms, rooms — honest, never faked.</span></li><li><strong>Multi-location content</strong><span>One brand, several stores, each store named properly. Price by the work — ask us.</span></li><li><strong>Reel covers & thumbnails</strong><span>The first frame customers judge in the feed.</span></li></ul></article>
+<article class="card menu"><p class="en">02 · Editing</p><h3>Your footage, finished properly</h3><ul><li><strong>Phone-video editing</strong><span>Hook first, clean cuts, colour, sound and a proper end card.</span></li><li><strong>Talking-head editing</strong><span>You speak to camera; we pace it and caption every word.</span></li><li><strong>Karaoke captions</strong><span>Word-by-word captions people can read with sound off.</span></li><li><strong>Subtitles — English & Nepali</strong><span>Clear, checked words, not machine noise.</span></li><li><strong>Creator editing</strong><span>Shorts, reels and TikToks in one recognisable style.</span></li><li><strong>Agency overflow</strong><span>Ten or more a month. Your client stays your client.</span></li><li><strong>Hooks & first three seconds</strong><span>The opening rebuilt so people stay for the rest.</span></li></ul></article>
+<article class="card menu"><p class="en">03 · Design & brand</p><h3>A classic face for the business</h3><ul><li><strong>Posters & flyers</strong><span>Offers, openings and events — phone and print files.</span></li><li><strong>Menu & price-list design</strong><span>Calm, readable, your real prices.</span></li><li><strong>Logo & brand kit</strong><span>Logo, colours, type and the rules to keep it consistent.</span></li><li><strong>Facebook, Instagram & TikTok branding</strong><span>Covers, profile, highlights and pinned posts that match.</span></li><li><strong>Page setup & first posts</strong><span>Your accounts stay in your name. We never ask for a password.</span></li><li><strong>One-page website</strong><span>A premium front door like this one — film, prices, contact.</span></li><li><strong>Festival poster packs</strong><span>Choose the designs; we fill your name, offer and price.</span></li></ul></article>
+<article class="card menu"><p class="en">04 · Content, every month</p><h3>Never wonder what to post</h3><ul><li><strong>30-day content calendar</strong><span>What to post each day, and what to film on a phone.</span></li><li><strong>50 hooks & scripts</strong><span>Opening lines and short scripts for your business.</span></li><li><strong>Captions & hashtags</strong><span>English first, Nepali where it fits. Calm, never shouting.</span></li><li><strong>Monthly content partner</strong><span>Reels, posters, captions and calendar, dates written down.</span></li><li><strong>Digital products</strong><span>Calendar, hooks/scripts and poster packs, ready-made below.</span></li><li><strong>Launch month</strong><span>New business: brand, Page, first films and first calendar together.</span></li><li><strong>Something else?</strong><span>Send the idea. If we can do it well we show a sample; if not, we say so plainly.</span></li></ul></article>
+</div>
+<div class="honest"><h3>Honestly, before you pay</h3><p>We do not do a real camera shoot or provide a model. We never guarantee views, sales or followers, and we never make fake reviews, fake clients or bought followers. A blurry video does not become 4K. AI work is labelled AI, music is licence-clean, and your photos, footage and accounts always stay yours.</p></div>
+</div></section>
 <section id="niches"><div class="wrap">
 <p class="kicker">Any client · any country</p><h2>Who we make films for</h2>
 <p class="sub">If customers choose you with their eyes first, a calm premium film helps them choose. We work in English first, Nepali where it fits, and we answer ourselves.</p>
@@ -233,12 +271,16 @@ footer p{margin-top:13px}
 <img class="logo" src="assets/logo.png" alt="Nova Reel N logo">
 <p class="kicker">Contact</p><h2>Your name, in a film, first.</h2>
 <p class="sub">Message us your business name, your town, and one thing you are proud of. We will reply ourselves, show you a sample, and tell you honestly if your job is one we can do well.</p>
-<div class="links">
-<a class="btn" href="https://t.me/novareelnepal" target="_blank" rel="noopener">Telegram @novareelnepal</a>
-<a class="btn ghost" href="mailto:novareelaistudio@gmail.com?subject=Sample%20for%20my%20business&body=Hello%20Nova%20Reel%2C%0A%0ABusiness%20name%3A%0ACity%20and%20country%3A%0AOne%20thing%20we%20are%20proud%20of%3A%0A">novareelaistudio@gmail.com</a>
-<a class="btn ghost" href="https://www.instagram.com/novareel.nepal/" target="_blank" rel="noopener">Instagram @novareel.nepal</a>
-<a class="btn ghost" href="https://www.facebook.com/profile.php?id=61597169623045" target="_blank" rel="noopener">Facebook — Nova Reel</a>
-<span class="soon">TikTok · coming</span>
+<div class="handles">
+<a class="handle" href="https://www.facebook.com/profile.php?id=61597169623045" target="_blank" rel="noopener"><span class="soc" aria-hidden="true">f</span><span><strong>Facebook — Nova Reel</strong><small>Films, prices and new samples</small></span></a>
+<a class="handle" href="https://www.instagram.com/novareel.nepal/" target="_blank" rel="noopener"><span class="soc"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></span><span><strong>Instagram @novareel.nepal</strong><small>Reels and the studio front page</small></span></a>
+<a class="handle" href="https://t.me/novareelnepal" target="_blank" rel="noopener"><span class="soc"><svg viewBox="0 0 24 24"><path d="M21 4L3 11l6 2 2 6 3-4 5 4 2-15z"/></svg></span><span><strong>Telegram @novareelnepal</strong><small>Fastest way to ask for a sample</small></span></a>
+<a class="handle" href="mailto:novareelaistudio@gmail.com"><span class="soc"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><span><strong>novareelaistudio@gmail.com</strong><small>Orders, footage and invoices</small></span></a>
+<a class="handle" href="https://www.facebook.com/reel/2452211462190064/" target="_blank" rel="noopener"><span class="soc">✦</span><span><strong>Watch our first film live</strong><small>Facebook reel · AI label on</small></span></a>
+<a class="handle" href="https://novareelnepal.github.io/"><span class="soc">✦</span><span><strong>novareelnepal.github.io</strong><small>This website, always current</small></span></a>
+<a class="handle" href="https://github.com/novareelnepal" target="_blank" rel="noopener"><span class="soc">GH</span><span><strong>GitHub @novareelnepal</strong><small>Where this site lives</small></span></a>
+<span class="handle"><span class="soc">♪</span><span><strong>TikTok — coming soon</strong><small>Link here the day the name is ours</small></span></span>
+<span class="handle"><span class="soc">▶</span><span><strong>YouTube — coming soon</strong><small>Shorts portfolio, being prepared</small></span></span>
 </div>
 <p class="note" style="margin-left:auto;margin-right:auto">Write in English or Nepali. A person replies, not a sales machine.</p>
 </div></section>
@@ -247,7 +289,7 @@ footer p{margin-top:13px}
 <p class="b">NOVA REEL ✦</p>
 <p>Tapai ko pasal, tapai ko reel — shoot bina.</p>
 <p>One-person studio in Nepal · AI-made openly, AI label on · No fake clients, no fake reviews, no promised sales.</p>
-<p><a href="mailto:novareelaistudio@gmail.com">novareelaistudio@gmail.com</a> · <a href="https://t.me/novareelnepal">Telegram @novareelnepal</a> · <a href="https://www.instagram.com/novareel.nepal/">Instagram</a></p>
+<div class="socials" style="justify-content:center;margin:20px 0"><a class="soc" aria-label="Facebook" href="https://www.facebook.com/profile.php?id=61597169623045">f</a><a class="soc" aria-label="Instagram" href="https://www.instagram.com/novareel.nepal/">◎</a><a class="soc" aria-label="Telegram" href="https://t.me/novareelnepal">➤</a><a class="soc" aria-label="Email" href="mailto:novareelaistudio@gmail.com">✉</a><a class="soc" aria-label="GitHub" href="https://github.com/novareelnepal">GH</a></div><p><a href="mailto:novareelaistudio@gmail.com">novareelaistudio@gmail.com</a> · <a href="https://t.me/novareelnepal">Telegram @novareelnepal</a> · <a href="https://www.instagram.com/novareel.nepal/">Instagram</a></p>
 </div></footer>
 </body>
 </html>
