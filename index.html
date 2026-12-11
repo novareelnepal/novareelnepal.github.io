@@ -126,12 +126,32 @@ h2{letter-spacing:.01em}.kicker{display:flex;align-items:center;gap:14px}.kicker
 .curnote{border:1px solid var(--dGold);padding:18px 22px;margin:0 0 34px;color:var(--dim);font-size:14.5px;background:rgba(198,160,84,.06)}
 .curnote strong{color:var(--lgold)}
 @media(max-width:700px){.curwrap label{display:none}.amount{white-space:normal}}
+
+/* order form */
+.orderbox{display:grid;gap:28px}
+@media(min-width:900px){.orderbox{grid-template-columns:1.25fr .75fr}}
+.oform{display:grid;gap:16px}
+@media(min-width:640px){.oform .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}}
+.oform label{font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--lgold);display:block;margin-bottom:7px}
+.oform input,.oform select,.oform textarea{width:100%;background:#100E0C;border:1px solid var(--line);color:var(--cream);padding:14px 15px;font:15.5px var(--sans);border-radius:2px}
+.oform input:focus,.oform select:focus,.oform textarea:focus{outline:2px solid var(--gold);outline-offset:1px;border-color:var(--gold)}
+.oform textarea{min-height:104px;resize:vertical}
+.oform .consent{display:flex;gap:11px;align-items:flex-start;color:var(--dim);font-size:14px;text-transform:none;letter-spacing:0}
+.oform .consent input{width:auto;margin-top:5px}
+.oform button.btn{cursor:pointer;font-family:var(--sans)}
+.summary{border:1px solid var(--dGold);padding:28px;background:linear-gradient(155deg,#1A1611,#100E0C);height:fit-content;position:sticky;top:92px}
+.summary img{width:58px;height:58px;border-radius:50%;margin-bottom:16px}
+.summary .ref{font-size:12px;letter-spacing:.14em;color:var(--muted)}
+.summary h3{font-family:var(--serif);font-size:25px;font-weight:400;margin:10px 0}
+.summary .amt{font-family:var(--serif);font-size:34px;color:var(--lgold);line-height:1.2}
+.summary p{color:var(--dim);font-size:14px;margin-top:12px}
+.summary hr{border:0;border-top:1px solid var(--line);margin:20px 0}
 </style>
 </head>
 <body>
 <header><div class="wrap bar">
 <a class="brand" href="#top"><img src="assets/logo.png" alt="">NOVA REEL</a>
-<nav aria-label="Main"><a href="#work">Work</a><a href="#services">Services</a><a href="#niches">Who we help</a><a href="#samples">Sample</a><a href="#prices">Prices</a><a href="#how">How</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav><div class="curwrap"><label for="currency">Currency</label><select id="currency" aria-label="Choose your currency"></select></div><div class="socials head-soc"><a class="soc" aria-label="Facebook" href="https://www.facebook.com/profile.php?id=61597169623045">f</a><a class="soc" aria-label="Instagram" href="https://www.instagram.com/novareel.nepal/">◎</a><a class="soc" aria-label="Telegram" href="https://t.me/novareelnepal">➤</a><a class="soc" aria-label="Email" href="mailto:novareelaistudio@gmail.com">✉</a></div>
+<nav aria-label="Main"><a href="#work">Work</a><a href="#services">Services</a><a href="#niches">Who we help</a><a href="#samples">Sample</a><a href="#prices">Prices</a><a href="#how">How</a><a href="#order">Order</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav><div class="curwrap"><label for="currency">Currency</label><select id="currency" aria-label="Choose your currency"></select></div><div class="socials head-soc"><a class="soc" aria-label="Facebook" href="https://www.facebook.com/profile.php?id=61597169623045">f</a><a class="soc" aria-label="Instagram" href="https://www.instagram.com/novareel.nepal/">◎</a><a class="soc" aria-label="Telegram" href="https://t.me/novareelnepal">➤</a><a class="soc" aria-label="Email" href="mailto:novareelaistudio@gmail.com">✉</a></div>
 </div></header>
 <main id="top">
 <div class="wrap hero">
@@ -268,6 +288,50 @@ h2{letter-spacing:.01em}.kicker{display:flex;align-items:center;gap:14px}.kicker
 <div class="honest"><h3>One thing, openly</h3><p><strong>We do not guarantee sales, views or followers.</strong> A reel shows people your business; whether they buy depends on your food, your prices and your service. What we promise is good work, on the date we agree — AI-made openly, label on, your photos and footage always yours.</p></div>
 </div></section>
 
+
+<section id="order"><div class="wrap">
+<p class="kicker">Order · sample first</p><h2>Choose your package. We confirm in writing.</h2>
+<p class="sub">This is an order request, not a payment. We reply ourselves, show the standard, confirm the exact work and dates, and only then send your Nova Reel invoice with private payment details. No card or bank details are asked for on this page.</p>
+<div class="orderbox">
+<form class="oform" id="orderForm" action="https://formsubmit.co/novareelaistudio@gmail.com" method="POST">
+<input type="hidden" name="_subject" id="fSubject" value="Nova Reel order request">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_next" value="https://novareelnepal.github.io/order-thanks.html">
+<input type="hidden" name="_autoresponse" id="fAuto" value="Thank you — Nova Reel has received your order request. This is not a payment and no money has been taken. We will confirm the exact work, dates and price in writing, then send your Nova Reel invoice with our logo and private payment details. Sample first. — Nova Reel, novareelaistudio@gmail.com, Telegram @novareelnepal">
+<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+<input type="hidden" name="Order reference" id="fRef">
+<input type="hidden" name="Package price on invoice" id="fPrice">
+<input type="hidden" name="Currency shown to client" id="fCurrency">
+<input type="hidden" name="Advance" id="fAdvance">
+<div class="two">
+<div><label for="oName">Your name *</label><input id="oName" name="Name" required autocomplete="name"></div>
+<div><label for="oBiz">Business name *</label><input id="oBiz" name="Business" required autocomplete="organization"></div>
+</div>
+<div class="two">
+<div><label for="oEmail">Email *</label><input id="oEmail" name="email" type="email" required autocomplete="email"></div>
+<div><label for="oCountry">City &amp; country *</label><input id="oCountry" name="City and country" required placeholder="Melbourne, Australia"></div>
+</div>
+<div><label for="oPackage">Package *</label><select id="oPackage" name="Package" required></select></div>
+<div class="two">
+<div><label for="oLang">Language &amp; voice</label><input id="oLang" name="Language and voice" placeholder="Australian English"></div>
+<div><label for="oLink">Instagram / Facebook / website</label><input id="oLink" name="Business link" placeholder="@yourbusiness"></div>
+</div>
+<div><label for="oNotes">What are you proud of? Offers, dates, notes</label><textarea id="oNotes" name="Notes" placeholder="One thing you are proud of, your best offer, and any date that matters."></textarea></div>
+<label class="consent"><input type="checkbox" required name="Consent" value="Yes — Nova Reel may email me about this order"> Nova Reel may email me about this order. I understand this form does not take payment, AI work is labelled AI, and sales or views are not guaranteed.</label>
+<div class="cta" style="margin-top:4px"><button class="btn" type="submit">Send order request ✦</button><a class="btn ghost" id="mailFallback" href="mailto:novareelaistudio@gmail.com">Or email it instead</a></div>
+<p class="note" style="margin-top:2px;font-size:13.5px">The form is delivered by FormSubmit, a free form-to-email service, with its spam check on. Prefer not to use it? “Email it instead” opens the same order in your own email app, or message <a href="https://t.me/novareelnepal">Telegram @novareelnepal</a>.</p>
+</form>
+<aside class="summary" aria-live="polite">
+<img src="assets/logo.png" alt="Nova Reel logo">
+<p class="ref" id="sumRef">ORDER REFERENCE</p>
+<h3 id="sumName">Trial</h3>
+<div class="amt" id="sumAmt">US$79</div>
+<p id="sumDetail"></p><hr>
+<p><strong style="color:var(--cream)">What happens next</strong><br>1 · We confirm the work and dates.<br>2 · You receive the invoice email with our logo.<br>3 · Payment details come privately on that invoice — card link or Wise abroad where confirmed; eSewa, Khalti or bank in Nepal.<br>4 · Work begins after the agreed advance.</p>
+<p>Account numbers are never published on this website.</p>
+</aside>
+</div></div></section>
+
 <section id="faq"><div class="wrap">
 <p class="kicker">Questions, answered plainly</p><h2>Before you ask</h2>
 <div class="steps">
@@ -369,6 +433,57 @@ function nrApply(code){
  let saved=null; try{saved=localStorage.getItem("nova-reel-currency")}catch(e){}
  nrApply(NR_CURRENCIES[saved]?saved:nrDetect());
  sel.addEventListener("change",()=>{try{localStorage.setItem("nova-reel-currency",sel.value)}catch(e){} nrApply(sel.value);});
+})();
+</script>
+
+<script>
+/* Nova Reel order — static site, so this is a request + unique reference.
+   The sequential invoice number is assigned by Nova Reel on confirmation,
+   never guessed in the browser (two visitors could get the same number). */
+const NR_PACKAGES=[
+ {id:"trial",name:"Trial — 4 reels (abroad)",usd:79,adv:"50% advance",detail:"4 reels with captions, first reel within 48 hours, all four within 6 days, 30-day calendar, one revision round."},
+ {id:"season",name:"Season Pack — 6 reels + 5 posters (abroad)",usd:249,adv:"50% advance",detail:"6 reels, 5 filled offer posters, captions, calendar, 50 hooks & scripts, dates written first, one revision round."},
+ {id:"starter",name:"Business Starter — 6 reels (Nepal)",npr:12500,adv:"50% advance",detail:"6 reels, captions and posting calendar. First reel in 48 hours, full pack in 8 days. Lite NPR 10,000 if you supply good photos and video — tell us in notes."},
+ {id:"nepal-trial",name:"Trial Pack — 4 reels (Nepal)",npr:8000,adv:"50% advance",detail:"4 reels with captions, first reel in 48 hours, full pack in 6 days, 30-day calendar."},
+ {id:"monthly",name:"Monthly — 8 reels a month (Nepal)",npr:15000,adv:"Confirmed in writing",detail:"8 reels a month, captions, fresh calendar and festival posters."},
+ {id:"edit1",name:"Editing — one reel, your footage",usd:25,nprFixed:1800,adv:"Confirmed in writing",detail:"Up to 60 seconds: hook, clean cut, captions, licence-clean music, end card."},
+ {id:"edit4",name:"Editing — four reels, your footage",usd:69,nprFixed:6400,adv:"50% advance",detail:"One style, one clean folder, posting notes."},
+ {id:"edit8",name:"Editing — eight a month",usd:129,nprFixed:12000,adv:"Confirmed in writing",detail:"For a business or creator filming every week."},
+ {id:"small",name:"One small job / design / digital product",ask:true,adv:"Confirmed in writing",detail:"Tell us in notes: one reel, posters, menu, logo, Page setup, calendar, hooks, or poster pack. Exact price from the list above, confirmed before any payment."},
+ {id:"sample",name:"Sample first — help me choose",ask:true,adv:"No payment now",detail:"Send your business name and one thing you are proud of. We show the standard first, then you decide."}
+];
+(function(){
+ const $=id=>document.getElementById(id);
+ const ref="NR-"+new Date().getFullYear()+"-"+Math.random().toString(36).slice(2,8).toUpperCase();
+ const sel=$("oPackage");
+ NR_PACKAGES.forEach(p=>{const o=document.createElement("option");o.value=p.name;o.textContent=p.name+(p.usd?" · US$"+p.usd:p.npr?" · NPR "+p.npr.toLocaleString():"");o.dataset.id=p.id;sel.appendChild(o);});
+ function pkg(){return NR_PACKAGES[sel.selectedIndex]||NR_PACKAGES[0]}
+ function amounts(){
+  const p=pkg(),code=($("currency")||{}).value||"USD",c=NR_CURRENCIES[code]||NR_CURRENCIES.USD;
+  if(p.ask)return{shown:"Price in writing",invoice:"Exact price confirmed in writing before payment",code};
+  if(p.npr)return{shown:"NPR "+p.npr.toLocaleString(),invoice:"NPR "+p.npr.toLocaleString(),code:"NPR"};
+  if(code==="NPR"&&p.nprFixed)return{shown:"NPR "+p.nprFixed.toLocaleString(),invoice:"NPR "+p.nprFixed.toLocaleString()+" in Nepal (US$"+p.usd+" abroad)",code};
+  if(code==="USD")return{shown:"US$"+p.usd,invoice:"US$"+p.usd,code};
+  return{shown:"≈ "+c.sym+nrClean(p.usd*c.rate).toLocaleString(),invoice:"US$"+p.usd+" (shown approx in "+code+")",code};
+ }
+ function update(){
+  const p=pkg(),a=amounts();
+  $("sumRef").textContent="ORDER REFERENCE · "+ref;
+  $("sumName").textContent=p.name; $("sumAmt").textContent=a.shown;
+  $("sumDetail").textContent=p.detail+" "+p.adv+". Invoice: "+a.invoice+".";
+  $("fRef").value=ref; $("fPrice").value=a.invoice; $("fCurrency").value=a.code; $("fAdvance").value=p.adv;
+  $("fSubject").value="Nova Reel order "+ref+" — "+p.name;
+  $("fAuto").value="Thank you — Nova Reel has received your order request "+ref+" ("+p.name+", "+a.invoice+"). This is not a payment and no money has been taken. We will confirm the exact work, dates and price in writing, then send your Nova Reel invoice with our logo and private payment details. Sample first. — Nova Reel, novareelaistudio@gmail.com, Telegram @novareelnepal";
+  const body=["Order reference: "+ref,"Name: "+$("oName").value,"Business: "+$("oBiz").value,"Email: "+$("oEmail").value,"City and country: "+$("oCountry").value,"Package: "+p.name,"Price on invoice: "+a.invoice,"Currency shown: "+a.code,"Advance: "+p.adv,"Language and voice: "+$("oLang").value,"Business link: "+$("oLink").value,"Notes: "+$("oNotes").value].join("\n");
+  $("mailFallback").href="mailto:novareelaistudio@gmail.com?subject="+encodeURIComponent("Nova Reel order "+ref+" — "+p.name)+"&body="+encodeURIComponent(body);
+ }
+ ["oName","oBiz","oEmail","oCountry","oLang","oLink","oNotes"].forEach(id=>$(id).addEventListener("input",update));
+ sel.addEventListener("change",update);
+ const cur=$("currency"); if(cur)cur.addEventListener("change",()=>setTimeout(update,0));
+ // package buttons / links may use #order?trial etc.
+ const want=(location.hash.match(/order[?=&-]([a-z0-9-]+)/i)||[])[1];
+ if(want){const i=NR_PACKAGES.findIndex(p=>p.id===want.toLowerCase()); if(i>=0)sel.selectedIndex=i;}
+ update();
 })();
 </script>
 </body>
