@@ -112,25 +112,37 @@ h2{letter-spacing:.01em}.kicker{display:flex;align-items:center;gap:14px}.kicker
 @media(min-width:680px){.handles{grid-template-columns:1fr 1fr}}
 .handle{display:flex;gap:13px;align-items:center;border:1px solid var(--line);padding:13px 16px;color:var(--dim);text-decoration:none;background:rgba(20,18,16,.72)}
 .handle strong{color:var(--cream);display:block;font-size:14.5px;line-height:1.35}.handle small{color:var(--muted);font-size:12.5px}
-.head-soc .soc{width:34px;height:34px;font-size:13px}@media(max-width:1080px){.head-soc{display:none}}@media(max-width:700px){.film .frame{transform:rotateY(-3deg)}.card:hover{transform:none}nav{gap:12px}}
+.head-soc .soc{width:34px;height:34px;font-size:13px}@media(max-width:1400px){.head-soc{display:none}}@media(max-width:700px){.film .frame{transform:rotateY(-3deg)}.card:hover{transform:none}nav{gap:12px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}.film .frame,.card,.sample{transform:none!important}}
 
+
+/* currency */
+.curwrap{display:flex;align-items:center;gap:8px}
+.curwrap label{font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+#currency{appearance:none;background:linear-gradient(145deg,#1A1611,#100E0C);color:var(--lgold);border:1px solid var(--dGold);border-radius:99px;padding:8px 30px 8px 14px;font:600 13px var(--sans);letter-spacing:.06em;cursor:pointer;background-image:linear-gradient(45deg,transparent 50%,var(--lgold) 50%),linear-gradient(135deg,var(--lgold) 50%,transparent 50%);background-position:calc(100% - 17px) 55%,calc(100% - 12px) 55%;background-size:5px 5px;background-repeat:no-repeat}
+#currency:focus-visible{outline:2px solid var(--lgold);outline-offset:2px}
+.usdbase{display:block;font-size:12px;color:var(--muted);font-family:var(--sans);letter-spacing:.04em;margin-top:3px}
+.amount .usdbase{font-size:11.5px;text-align:right}
+.curnote{border:1px solid var(--dGold);padding:18px 22px;margin:0 0 34px;color:var(--dim);font-size:14.5px;background:rgba(198,160,84,.06)}
+.curnote strong{color:var(--lgold)}
+@media(max-width:700px){.curwrap label{display:none}.amount{white-space:normal}}
 </style>
 </head>
 <body>
 <header><div class="wrap bar">
 <a class="brand" href="#top"><img src="assets/logo.png" alt="">NOVA REEL</a>
-<nav aria-label="Main"><a href="#work">Work</a><a href="#services">Services</a><a href="#niches">Who we help</a><a href="#samples">Sample</a><a href="#prices">Prices</a><a href="#how">How</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav><div class="socials head-soc"><a class="soc" aria-label="Facebook" href="https://www.facebook.com/profile.php?id=61597169623045">f</a><a class="soc" aria-label="Instagram" href="https://www.instagram.com/novareel.nepal/">◎</a><a class="soc" aria-label="Telegram" href="https://t.me/novareelnepal">➤</a><a class="soc" aria-label="Email" href="mailto:novareelaistudio@gmail.com">✉</a></div>
+<nav aria-label="Main"><a href="#work">Work</a><a href="#services">Services</a><a href="#niches">Who we help</a><a href="#samples">Sample</a><a href="#prices">Prices</a><a href="#how">How</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav><div class="curwrap"><label for="currency">Currency</label><select id="currency" aria-label="Choose your currency"></select></div><div class="socials head-soc"><a class="soc" aria-label="Facebook" href="https://www.facebook.com/profile.php?id=61597169623045">f</a><a class="soc" aria-label="Instagram" href="https://www.instagram.com/novareel.nepal/">◎</a><a class="soc" aria-label="Telegram" href="https://t.me/novareelnepal">➤</a><a class="soc" aria-label="Email" href="mailto:novareelaistudio@gmail.com">✉</a></div>
 </div></header>
 <main id="top">
 <div class="wrap hero">
 <div>
-<p class="eyebrow">Nova Reel ✦ For businesses worldwide</p>
+<p class="eyebrow">Nova Reel ✦ All in One Studio · Worldwide</p>
 <h1>Reels for your business, <em>no shoot needed.</em></h1>
 <div class="rule"></div>
 <p class="np">Tapai ko pasal, tapai ko reel — shoot bina.</p>
 <p class="lead">Nova Reel is a one-person studio in Nepal. We make quiet, premium reels for restaurants, cafés, salons, gyms, hotels, creators and small businesses — in any country — no camera shoot, no model, no lost days. Your own photos, menu and offers, or professional editing of the footage you already have. You always talk to the person making your reel.</p>
 <div class="cta"><a class="btn" href="https://t.me/novareelnepal" target="_blank" rel="noopener">Message us on Telegram</a><a class="btn ghost" href="mailto:novareelaistudio@gmail.com?subject=Sample%20for%20my%20business&body=Hello%20Nova%20Reel%2C%0A%0ABusiness%20name%3A%0ACity%20and%20country%3A%0AOne%20thing%20we%20are%20proud%20of%3A%0A">Email for a sample</a><a class="btn ghost" href="#prices">Prices</a></div>
+<p class="ai"><strong>Film, editing, design, brand, website and content — one studio.</strong> Narration to match your customers: Australian, British, American or Canadian English, with captions and subtitles in the language your order needs — we confirm the exact language and voice with you before work begins.</p>
 <p class="ai"><strong>AI-made, openly</strong> — the platform AI label stays on. Sample first, then you decide.</p>
 </div>
 <figure class="film">
@@ -197,20 +209,21 @@ h2{letter-spacing:.01em}.kicker{display:flex;align-items:center;gap:14px}.kicker
 <p class="kicker">Prices · written down</p><h2>Open prices, no hidden cost</h2>
 <p class="sub">What, how much and by which date — agreed in writing before work starts. If a pack is more than you need, we make the work smaller; we do not play discount games.</p>
 
-<h3 class="big" style="margin-top:0">For businesses abroad · USD</h3>
+<p class="curnote" id="curnote"><strong>Prices in your currency.</strong> We chose it from your time zone only — no tracking. Change it any time at the top of the page.</p>
+<h3 class="big" style="margin-top:0">For businesses abroad</h3>
 <div class="grid c2" style="margin-top:24px">
-<article class="card featured"><p class="en">First order</p><h3>Trial</h3><p class="price">US$79 <small>total</small></p><ul>
+<article class="card featured"><p class="en">First order</p><h3>Trial</h3><p class="price"><span data-usd="79">US$79</span> <small>total</small></p><ul>
 <li><strong>4 reels</strong> with captions, from your own photos and offers</li>
 <li>First reel within <strong>48 hours</strong>, all four within 6 days</li>
 <li>30-day content calendar included</li><li>One revision round</li></ul></article>
-<article class="card"><p class="en">The whole season</p><h3>Season Pack</h3><p class="price">US$249 <small>total</small></p><ul>
+<article class="card"><p class="en">The whole season</p><h3>Season Pack</h3><p class="price"><span data-usd="249">US$249</span> <small>total</small></p><ul>
 <li><strong>6 reels</strong> with captions</li>
 <li><strong>5 offer posters</strong> with your name, offer and prices filled in</li>
 <li>Content calendar and 50 reel hooks &amp; scripts included</li>
 <li>Every delivery date written down first · one revision round</li></ul></article>
 </div>
 
-<h3 class="big">Nepal ka business ka lagi · NPR</h3>
+<h3 class="big">Nepal ka business ka lagi · NPR <small style="font-size:13px;color:var(--muted);font-family:var(--sans)">(fixed Nepal prices — these do not change with the selector)</small></h3>
 <div class="grid c3" style="margin-top:24px">
 <article class="card featured"><p class="en">Main pack</p><h3>Business Starter</h3><p class="price">NPR 12,500</p><ul>
 <li><strong>6 reels</strong> + captions + posting calendar</li>
@@ -227,17 +240,17 @@ h2{letter-spacing:.01em}.kicker{display:flex;align-items:center;gap:14px}.kicker
 
 <h3 class="big">Editing only — your footage</h3>
 <div class="rows" style="margin-top:20px">
-<div class="row"><div class="what"><h3>One reel, up to 60 seconds</h3><p>Hook, clean cut, captions, music, end card.</p></div><div class="amount">NPR 1,800 · $25</div></div>
-<div class="row"><div class="what"><h3>Four reels</h3><p>One style, one folder, posting notes.</p></div><div class="amount">NPR 6,400 · $69</div></div>
-<div class="row"><div class="what"><h3>Eight a month</h3><p>For a business or creator filming every week.</p></div><div class="amount">NPR 12,000 · $129</div></div>
-<div class="row"><div class="what"><h3>Agency overflow</h3><p>Ten or more a month. Your client stays your client.</p></div><div class="amount">from NPR 1,200 · $14 / reel</div></div>
+<div class="row"><div class="what"><h3>One reel, up to 60 seconds</h3><p>Hook, clean cut, captions, music, end card.</p></div><div class="amount"><span data-usd="25" data-npr="NPR 1,800">US$25</span></div></div>
+<div class="row"><div class="what"><h3>Four reels</h3><p>One style, one folder, posting notes.</p></div><div class="amount"><span data-usd="69" data-npr="NPR 6,400">US$69</span></div></div>
+<div class="row"><div class="what"><h3>Eight a month</h3><p>For a business or creator filming every week.</p></div><div class="amount"><span data-usd="129" data-npr="NPR 12,000">US$129</span></div></div>
+<div class="row"><div class="what"><h3>Agency overflow</h3><p>Ten or more a month. Your client stays your client.</p></div><div class="amount">from <span data-usd="14" data-npr="NPR 1,200">US$14</span> / reel</div></div>
 </div>
 
 <h3 class="big">One small job, or ready-made</h3>
 <div class="rows" style="margin-top:20px">
 <div class="row"><div class="what"><h3>One reel · 5 posters</h3><p>24–48 hours once your photos and words arrive, one revision included.</p></div><div class="amount">NPR 2,000 each</div></div>
 <div class="row"><div class="what"><h3>Menu design · Logo + cover + profile · Page setup + first 3 posts</h3><p>Printing is yours; the files are ours to make properly.</p></div><div class="amount">NPR 2,500 · 3,000 · 3,500</div></div>
-<div class="row"><div class="what"><h3>Christmas &amp; New Year poster pack</h3><p>Choose 5 of 14 designs; we fill your name, offer and price within 24 hours.</p></div><div class="amount">NPR 999 · $15</div></div>
+<div class="row"><div class="what"><h3>Christmas &amp; New Year poster pack</h3><p>Choose 5 of 14 designs; we fill your name, offer and price within 24 hours.</p></div><div class="amount"><span data-usd="15" data-npr="NPR 999">US$15</span></div></div>
 <div class="row"><div class="what"><h3>30-day content calendar · 50 hooks &amp; scripts</h3><p>What to post, what to film on a phone, and the words to start with. Ask us about taking all three together.</p></div><div class="amount">NPR 1,499 · 999</div></div>
 </div>
 <p class="note"><strong>Payment.</strong> In Nepal: eSewa or bank, details only after we agree the work. Abroad: a secure card link or bank transfer — we confirm the exact route with your invoice before you pay anything. Packs are 50% advance and 50% on delivery unless a small job says otherwise in writing. Ad spend is always yours, paid by you directly to the platform.</p>
@@ -291,5 +304,72 @@ h2{letter-spacing:.01em}.kicker{display:flex;align-items:center;gap:14px}.kicker
 <p>One-person studio in Nepal · AI-made openly, AI label on · No fake clients, no fake reviews, no promised sales.</p>
 <div class="socials" style="justify-content:center;margin:20px 0"><a class="soc" aria-label="Facebook" href="https://www.facebook.com/profile.php?id=61597169623045">f</a><a class="soc" aria-label="Instagram" href="https://www.instagram.com/novareel.nepal/">◎</a><a class="soc" aria-label="Telegram" href="https://t.me/novareelnepal">➤</a><a class="soc" aria-label="Email" href="mailto:novareelaistudio@gmail.com">✉</a><a class="soc" aria-label="GitHub" href="https://github.com/novareelnepal">GH</a></div><p><a href="mailto:novareelaistudio@gmail.com">novareelaistudio@gmail.com</a> · <a href="https://t.me/novareelnepal">Telegram @novareelnepal</a> · <a href="https://www.instagram.com/novareel.nepal/">Instagram</a></p>
 </div></footer>
+
+<script>
+/* Nova Reel currency — rates checked 11 Dec 2026 (approx, per 1 USD).
+   Edit this one table to update the whole site. Invoice is USD abroad, NPR in Nepal. */
+const NR_RATES_DATE="11 December 2026";
+const NR_CURRENCIES={
+ USD:{rate:1,      sym:"US$", name:"US dollar"},
+ AUD:{rate:1.534,  sym:"A$",  name:"Australian dollar"},
+ GBP:{rate:0.773,  sym:"£",   name:"British pound"},
+ CAD:{rate:1.437,  sym:"C$",  name:"Canadian dollar"},
+ EUR:{rate:0.927,  sym:"€",   name:"Euro"},
+ NZD:{rate:1.858,  sym:"NZ$", name:"New Zealand dollar"},
+ JPY:{rate:161.3,  sym:"¥",   name:"Japanese yen"},
+ INR:{rate:92.4,   sym:"₹",   name:"Indian rupee"},
+ NPR:{rate:148.1,  sym:"NPR ",name:"Nepalese rupee"},
+ AED:{rate:3.673,  sym:"AED ",name:"UAE dirham"},
+ SGD:{rate:1.29,   sym:"S$",  name:"Singapore dollar"}
+};
+function nrClean(v){ // calm premium numbers, never 118.37
+ if(v>=10000) return Math.round(v/500)*500;
+ if(v>=1000)  return Math.round(v/100)*100;
+ if(v>=100)   return Math.round(v/5)*5;
+ return Math.round(v);
+}
+function nrDetect(){
+ try{
+  const tz=(Intl.DateTimeFormat().resolvedOptions().timeZone||"");
+  if(tz.startsWith("Australia/")||tz==="Pacific/Hobart") return "AUD";
+  if(tz==="Europe/London") return "GBP";
+  if(tz==="Asia/Kathmandu"||tz==="Asia/Katmandu") return "NPR";
+  if(tz==="Asia/Kolkata"||tz==="Asia/Calcutta") return "INR";
+  if(tz==="Asia/Tokyo") return "JPY";
+  if(tz==="Asia/Dubai") return "AED";
+  if(tz==="Asia/Singapore") return "SGD";
+  if(tz.startsWith("Pacific/Auckland")||tz==="Pacific/Chatham") return "NZD";
+  if(/America\/(Toronto|Vancouver|Edmonton|Winnipeg|Montreal|Halifax|Regina|St_Johns|Whitehorse|Yellowknife|Iqaluit|Moncton|Goose_Bay|Blanc-Sablon|Atikokan|Creston|Dawson|Dawson_Creek|Fort_Nelson|Inuvik|Rankin_Inlet|Resolute|Swift_Current)/.test(tz)) return "CAD";
+  if(tz.startsWith("Europe/")&&!/London|Zurich|Moscow|Istanbul|Kyiv|Kiev|Minsk/.test(tz)) return "EUR";
+  if(tz.startsWith("America/")||tz.startsWith("US/")||tz==="Pacific/Honolulu") return "USD";
+  const lang=(navigator.language||"").toUpperCase();
+  const byRegion={AU:"AUD",GB:"GBP",CA:"CAD",NZ:"NZD",JP:"JPY",IN:"INR",NP:"NPR",AE:"AED",SG:"SGD",US:"USD",DE:"EUR",FR:"EUR",ES:"EUR",IT:"EUR",NL:"EUR",IE:"EUR",PT:"EUR",AT:"EUR",BE:"EUR",FI:"EUR"};
+  const m=lang.match(/-([A-Z]{2})$/); if(m&&byRegion[m[1]]) return byRegion[m[1]];
+ }catch(e){}
+ return "USD";
+}
+function nrApply(code){
+ const c=NR_CURRENCIES[code]||NR_CURRENCIES.USD;
+ document.querySelectorAll("[data-usd]").forEach(el=>{
+  const usd=parseFloat(el.dataset.usd);
+  if(code==="NPR"&&el.dataset.npr){ el.innerHTML=el.dataset.npr; return; } // fixed Nepal price wins
+  if(code==="USD"){ el.innerHTML="US$"+usd; return; }
+  const v=nrClean(usd*c.rate).toLocaleString("en-US");
+  el.innerHTML="≈ "+c.sym+v+'<span class="usdbase">US$'+usd+" on the invoice</span>";
+ });
+ const n=document.getElementById("curnote");
+ if(n) n.innerHTML = code==="USD"
+  ? "<strong>Prices in US dollars.</strong> Chosen from your time zone only — no tracking. Change currency any time at the top of the page. Nepal prices below are fixed in NPR."
+  : "<strong>≈ Approx in your currency ("+code+").</strong> Invoice in USD (Nepal NPR) — the exact amount is confirmed before payment, because card and bank rates move a little. Rates checked "+NR_RATES_DATE+". Chosen from your time zone only, no tracking; change it any time at the top.";
+ const sel=document.getElementById("currency"); if(sel) sel.value=code;
+}
+(function(){
+ const sel=document.getElementById("currency");
+ Object.keys(NR_CURRENCIES).forEach(k=>{const o=document.createElement("option");o.value=k;o.textContent=k+" · "+NR_CURRENCIES[k].sym.trim();o.title=NR_CURRENCIES[k].name;sel.appendChild(o);});
+ let saved=null; try{saved=localStorage.getItem("nova-reel-currency")}catch(e){}
+ nrApply(NR_CURRENCIES[saved]?saved:nrDetect());
+ sel.addEventListener("change",()=>{try{localStorage.setItem("nova-reel-currency",sel.value)}catch(e){} nrApply(sel.value);});
+})();
+</script>
 </body>
 </html>
