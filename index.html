@@ -210,6 +210,34 @@ footer .b{color:#F8F1E2} footer a{color:#E2C47C}
 .promise div{border-top:2px solid var(--dGold);padding-top:16px;color:var(--dim);font-size:14.5px}
 .promise b{display:block;color:#12100D;font-family:var(--serif);font-size:21px;font-weight:400;margin-bottom:5px}
 .signature{font-family:var(--serif);font-style:italic;font-size:24px;color:#7E5E18;margin-top:22px}
+
+/* v6.1 compact header — currency small pill top-right (Mia, 11 Dec) */
+header .wrap{max-width:1480px;padding-left:24px;padding-right:24px}
+header .bar{flex-wrap:nowrap;gap:22px;padding-top:10px;padding-bottom:10px}
+header .brand{flex:0 0 auto;font-size:21px;letter-spacing:.22em;gap:13px}
+header .brand img{width:52px;height:52px}
+header nav{flex:1 1 auto;min-width:0;flex-wrap:nowrap;justify-content:center;gap:16px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+header nav::-webkit-scrollbar{display:none}
+header nav a{white-space:nowrap;font-size:12px;letter-spacing:.07em;padding:6px 0}
+header .head-soc{display:none}
+header .curwrap{flex:0 0 auto;margin-left:auto}
+header .curwrap label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+header #currency{height:30px;padding:4px 23px 4px 12px;font-size:12px;letter-spacing:.08em;background-position:calc(100% - 14px) 56%,calc(100% - 9px) 56%;background-size:5px 5px}
+section{scroll-margin-top:84px}
+.hero{padding-top:58px}
+@media(min-width:900px){.hero{padding-top:72px}}
+@media(max-width:1180px){header nav{justify-content:flex-start;gap:14px}header .brand{font-size:19px}header .brand img{width:48px;height:48px}}
+@media(max-width:760px){
+ header .wrap{padding-left:16px;padding-right:16px}
+ header .bar{flex-wrap:wrap;gap:6px 14px;padding-top:9px;padding-bottom:8px}
+ header .brand{order:1;font-size:18px;letter-spacing:.19em;gap:11px}
+ header .brand img{width:44px;height:44px}
+ header .curwrap{order:2}
+ header nav{order:3;flex:1 1 100%;justify-content:flex-start;gap:16px;padding:2px 0 4px}
+ header nav a{font-size:11.5px}
+ section{scroll-margin-top:112px}
+ .hero{padding-top:42px}
+}
 </style>
 </head>
 <body>
@@ -538,7 +566,7 @@ function nrApply(code){
 }
 (function(){
  const sel=document.getElementById("currency");
- Object.keys(NR_CURRENCIES).forEach(k=>{const o=document.createElement("option");o.value=k;o.textContent=k+" · "+NR_CURRENCIES[k].sym.trim();o.title=NR_CURRENCIES[k].name;sel.appendChild(o);});
+ Object.keys(NR_CURRENCIES).forEach(k=>{const o=document.createElement("option");o.value=k;o.textContent=k;o.title=NR_CURRENCIES[k].name;sel.appendChild(o);});
  let saved=null; try{saved=localStorage.getItem("nova-reel-currency")}catch(e){}
  nrApply(NR_CURRENCIES[saved]?saved:nrDetect());
  sel.addEventListener("change",()=>{try{localStorage.setItem("nova-reel-currency",sel.value)}catch(e){} nrApply(sel.value);});
