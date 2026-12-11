@@ -266,12 +266,30 @@ section{scroll-margin-top:84px}
 .sysrows .amount small{display:block;font-family:var(--sans);font-size:12.5px;color:var(--muted);margin-top:3px}
 .sysrows .what a{font-size:13.5px;font-weight:700;letter-spacing:.04em;text-decoration:none}
 @media(max-width:700px){.sysrows .amount{text-align:left}}
+
+/* v8 mini packages — approved 11 Dec 2026 */
+.minicard{display:flex;flex-direction:column}
+.minicard h3{font-family:var(--serif);font-size:26px;font-weight:400;line-height:1.18}
+.minicard .price{font-family:var(--serif);font-size:31px;color:var(--lgold);line-height:1.15;margin:10px 0 2px}
+.minicard .npr{font-size:13px;color:var(--muted);margin-top:0}
+.minicard .fine{font-size:13.5px;color:var(--muted)}
+.minicard .btn{margin-top:auto;text-align:center;padding:12px 16px}
+.minicard .body{margin-bottom:22px}
+.bundlebox{margin-top:22px;border:1px solid var(--dGold);background:linear-gradient(155deg,#12100D,#1B1610);color:#F6EFE2;padding:32px;display:grid;gap:22px;align-items:center}
+@media(min-width:860px){.bundlebox{grid-template-columns:1.35fr .65fr}}
+.bundlebox h3{font-family:var(--serif);font-size:32px;font-weight:400}
+.bundlebox p{color:#D8CDB8;font-size:15.5px;margin-top:9px}
+.bundlebox .en{font-size:11.5px;letter-spacing:.24em;text-transform:uppercase;color:#E2C47C;margin:0 0 10px}
+.bundlebox .price{font-family:var(--serif);font-size:38px;color:#E2C47C;line-height:1.1}
+.bundlebox .npr{font-size:13px;color:#B9AC95}
+.bundlebox .btn{background:#E2C47C;color:#171207;border-color:#E2C47C;text-align:center;display:block;margin-top:16px}
+.bundlebox .usdbase{color:#B9AC95}
 </style>
 </head>
 <body>
 <header><div class="wrap bar">
 <a class="brand" href="#top"><img src="assets/logo.png" alt="">NOVA REEL</a>
-<nav aria-label="Main"><a href="#work">Work</a><a href="#services">Services</a><a href="#systems">Systems</a><a href="#niches">Who we help</a><a href="#samples">Sample</a><a href="#prices">Prices</a><a href="#shop">Shop</a><a href="#how">How</a><a href="#order">Order</a><a href="#pay">Pay</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav><div class="curwrap"><label for="currency">Currency</label><select id="currency" aria-label="Choose your currency"></select></div><div class="socials head-soc"><a class="soc" aria-label="Facebook" href="https://www.facebook.com/profile.php?id=61597169623045">f</a><a class="soc" aria-label="Instagram" href="https://www.instagram.com/novareel.nepal/">◎</a><a class="soc" aria-label="Telegram" href="https://t.me/novareelnepal">➤</a><a class="soc" aria-label="Email" href="mailto:novareelaistudio@gmail.com">✉</a></div>
+<nav aria-label="Main"><a href="#work">Work</a><a href="#services">Services</a><a href="#systems">Systems</a><a href="#niches">Who we help</a><a href="#samples">Sample</a><a href="#prices">Prices</a><a href="#mini">Mini</a><a href="#shop">Shop</a><a href="#how">How</a><a href="#order">Order</a><a href="#pay">Pay</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav><div class="curwrap"><label for="currency">Currency</label><select id="currency" aria-label="Choose your currency"></select></div><div class="socials head-soc"><a class="soc" aria-label="Facebook" href="https://www.facebook.com/profile.php?id=61597169623045">f</a><a class="soc" aria-label="Instagram" href="https://www.instagram.com/novareel.nepal/">◎</a><a class="soc" aria-label="Telegram" href="https://t.me/novareelnepal">➤</a><a class="soc" aria-label="Email" href="mailto:novareelaistudio@gmail.com">✉</a></div>
 </div></header>
 <main id="top">
 <div class="wrap hero">
@@ -331,6 +349,7 @@ section{scroll-margin-top:84px}
 <li>Shop, gallery, prices, payment section and contact — fast on a phone</li>
 <li><strong>Simple page</strong> <span data-usd="99" data-npr="NPR 8,000">US$99</span> · care and updates <span data-usd="25" data-npr="NPR 2,000">US$25</span>/month</li>
 </ul>
+<p><strong>Add an order or booking request form — <span data-usd="59" data-npr="NPR 4,500">US$59</span>.</strong> Requests come to your email; you confirm each one yourself. It is a request form, not a card checkout. <a href="#order" data-order="order-form">Order this ✦</a></p>
 <p class="fine">Honestly: it is a fast static site, not a card checkout. Orders come to your email and you confirm in writing, exactly as we do here. Your domain stays in your own name and is paid by you; we never hold your accounts or ask for a password.</p>
 <a class="btn" href="#order" data-order="website">Order my website ✦</a></article>
 
@@ -443,9 +462,25 @@ section{scroll-margin-top:84px}
 <div class="row"><div class="what"><h3>One reel · 5 posters</h3><p>24–48 hours once your photos and words arrive, one revision included.</p></div><div class="amount">NPR 2,000 each</div></div>
 <div class="row"><div class="what"><h3>Menu design · Logo + cover + profile · Page setup + first 3 posts</h3><p>Printing is yours; the files are ours to make properly.</p></div><div class="amount">NPR 2,500 · 3,000 · 3,500</div></div>
 <div class="row"><div class="what"><h3>Christmas &amp; New Year poster pack</h3><p>Choose 5 of 14 designs; we fill your name, offer and price within 24 hours.</p></div><div class="amount"><span data-usd="15" data-npr="NPR 999">US$15</span></div></div>
+<div class="row"><div class="what"><h3>One Reel, Everywhere</h3><p>Any finished reel fitted for Facebook, Instagram, TikTok and Shorts, plus one square or wide version — nothing important under the buttons. Sample first; this is fitting, not a new scene or voice. <a href="#order" data-order="everywhere">Order this ✦</a></p></div><div class="amount"><span data-usd="15" data-npr="NPR 1,200">US$15</span></div></div>
 <div class="row"><div class="what"><h3>30-day content calendar · 50 hooks &amp; scripts</h3><p>What to post, what to film on a phone, and the words to start with. Ask us about taking all three together.</p></div><div class="amount">NPR 1,499 · 999</div></div>
 </div>
 <p class="note"><strong>Payment.</strong> In Nepal: eSewa or bank, details only after we agree the work. Abroad: a secure card link or bank transfer — we confirm the exact route with your invoice before you pay anything. Packs are 50% advance and 50% on delivery unless a small job says otherwise in writing. Ad spend is always yours, paid by you directly to the platform.</p>
+</div></section>
+
+<section id="mini"><div class="wrap">
+<p class="kicker">Small packages · finished for you</p><h2>Start small. See the work. Then decide.</h2>
+<p class="sub">One clear job, one written price, one revision round. These are made from your real name, prices, photos and words — not blank templates. Where a package is new in our studio, we say so plainly and show you the sample for your business before the full work begins.</p>
+<div class="grid c3">
+<article class="card minicard featured"><p class="en">Restaurants &amp; cafés · 3 days · sample first</p><h3>QR Menu Ready</h3><p class="price"><span data-usd="49" data-npr="NPR 3,500">US$49</span></p><p class="npr">Nepal · NPR 3,500 fixed</p><div class="body"><p>A menu your guest opens with their phone — up to 25 items, filled with your dishes and prices — and a print-ready QR card for the table.</p><p class="fine">New in the studio, so your menu sample comes first. It is a menu page, not a POS, ordering app or payment system; printing is yours.</p></div><a class="btn" href="#order" data-order="qr-menu">Order QR Menu ✦</a></article>
+<article class="card minicard"><p class="en">Opening soon · 3 days</p><h3>Opening Week</h3><p class="price"><span data-usd="59" data-npr="NPR 4,500">US$59</span></p><p class="npr">Nepal · NPR 4,500 fixed</p><div class="body"><p>One opening film, a poster and a story, with the captions and posting order ready before your first day.</p><p class="fine">Made from our concept film or your own photos. If your date is too close to do properly, we tell you before any money moves.</p></div><a class="btn" href="#order" data-order="opening-week">Order Opening Week ✦</a></article>
+<article class="card minicard"><p class="en">Staff wanted · 48 hours</p><h3>Hiring Kit</h3><p class="price"><span data-usd="45" data-npr="NPR 3,500">US$45</span></p><p class="npr">Nepal · NPR 3,500 fixed</p><div class="body"><p>A short film and poster that say the job clearly — and the pay, if you choose to share it — with a caption and the questions to ask.</p><p class="fine">Your real job and terms only. Nobody honest can guarantee who applies.</p></div><a class="btn" href="#order" data-order="hiring-kit">Order Hiring Kit ✦</a></article>
+<article class="card minicard"><p class="en">Real reviews only · 3 days</p><h3>Kind Words</h3><p class="price"><span data-usd="45" data-npr="NPR 3,500">US$45</span></p><p class="npr">Nepal · NPR 3,500 fixed</p><div class="body"><p>Two short films and three posts from the good reviews your guests already left, where your next guest will actually see them.</p><p class="fine">Real reviews, with permission, never invented or rewritten. No permission, no name.</p></div><a class="btn" href="#order" data-order="kind-words">Order Kind Words ✦</a></article>
+<article class="card minicard"><p class="en">One offer · 3 days</p><h3>Three Hooks</h3><p class="price"><span data-usd="45" data-npr="NPR 3,500">US$45</span></p><p class="npr">Nepal · NPR 3,500 fixed</p><div class="body"><p>Three first seconds for one offer, with three covers, three captions and a simple page on how to judge them. Post them; keep the one customers answer.</p><p class="fine">We make the creative. Your ad account and any ad spend stay yours, and results are never guaranteed.</p></div><a class="btn" href="#order" data-order="three-hooks">Order Three Hooks ✦</a></article>
+<article class="card minicard"><p class="en">Creators &amp; agencies · 4 days · sample first</p><h3>Five Clips</h3><p class="price"><span data-usd="89" data-npr="NPR 7,500">US$89</span></p><p class="npr">Nepal · NPR 7,500 fixed</p><div class="body"><p>One video up to thirty minutes becomes five captioned clips, with titles and covers — a week of posts from work you already did.</p><p class="fine">Sample clip first. This price needs your timestamps, transcript or the moments you love; choosing from hours of footage is agreed separately in writing.</p></div><a class="btn" href="#order" data-order="five-clips">Order Five Clips ✦</a></article>
+</div>
+<div class="bundlebox"><div><p class="en">For restaurants · one setup, three front doors</p><h3>Restaurant Ready</h3><p>The Season Pack, your QR menu and your Google Maps profile put right together — the film people see, the menu they open at the table, and the listing they check before they come. One setup of your name, photos and prices, so the bundle costs less than the three apart. No pretend urgency, no sales guarantee: sample first, dates in writing.</p></div><div><p class="price"><span data-usd="319" data-npr="NPR 18,000">US$319</span></p><p class="npr">Nepal · NPR 18,000 fixed · Starter + QR Menu + Maps</p><a class="btn" href="#order" data-order="restaurant-ready">Ask for Restaurant Ready ✦</a></div></div>
+<p class="note"><strong>Every mini package:</strong> one revision round, AI work labelled AI, your photos and footage always yours, and the date starts when your words and photos arrive. No guarantee of sales or views — nobody honest can give one. Sample first, written price, dates kept.</p>
 </div></section>
 
 <section id="shop"><div class="wrap">
@@ -579,7 +614,7 @@ section{scroll-margin-top:84px}
 <a class="handle" href="https://www.facebook.com/reel/2452211462190064/" target="_blank" rel="noopener"><span class="soc">✦</span><span><strong>Watch our first film live</strong><small>Facebook reel · AI label on</small></span></a>
 <a class="handle" href="https://novareelnepal.github.io/"><span class="soc">✦</span><span><strong>novareelnepal.github.io</strong><small>This website, always current</small></span></a>
 <a class="handle" href="https://github.com/novareelnepal" target="_blank" rel="noopener"><span class="soc">GH</span><span><strong>GitHub @novareelnepal</strong><small>Where this site lives</small></span></a>
-<span class="handle"><span class="soc">♪</span><span><strong>TikTok — coming soon</strong><small>Link here the day the name is ours</small></span></span>
+<a class="handle" href="https://www.tiktok.com/@novareelnepal" target="_blank" rel="noopener"><span class="soc" aria-hidden="true">♪</span><span><strong>TikTok — @novareelnepal</strong><small>Films for businesses, niche by niche</small></span></a>
 <span class="handle"><span class="soc">▶</span><span><strong>YouTube — coming soon</strong><small>Shorts portfolio, being prepared</small></span></span>
 </div>
 <p class="note" style="margin-left:auto;margin-right:auto">Write in English or Nepali. A person replies, not a sales machine.</p>
@@ -589,7 +624,7 @@ section{scroll-margin-top:84px}
 <p class="b">NOVA REEL ✦</p>
 <p>Tapai ko pasal, tapai ko reel — shoot bina.</p>
 <p>One-person studio in Nepal · AI-made openly, AI label on · No fake clients, no fake reviews, no promised sales.</p>
-<div class="socials" style="justify-content:center;margin:20px 0"><a class="soc" aria-label="Facebook" href="https://www.facebook.com/profile.php?id=61597169623045">f</a><a class="soc" aria-label="Instagram" href="https://www.instagram.com/novareel.nepal/">◎</a><a class="soc" aria-label="Telegram" href="https://t.me/novareelnepal">➤</a><a class="soc" aria-label="Email" href="mailto:novareelaistudio@gmail.com">✉</a><a class="soc" aria-label="GitHub" href="https://github.com/novareelnepal">GH</a></div><p><a href="mailto:novareelaistudio@gmail.com">novareelaistudio@gmail.com</a> · <a href="https://t.me/novareelnepal">Telegram @novareelnepal</a> · <a href="https://www.instagram.com/novareel.nepal/">Instagram</a></p>
+<div class="socials" style="justify-content:center;margin:20px 0"><a class="soc" aria-label="Facebook" href="https://www.facebook.com/profile.php?id=61597169623045">f</a><a class="soc" aria-label="Instagram" href="https://www.instagram.com/novareel.nepal/">◎</a><a class="soc" aria-label="Telegram" href="https://t.me/novareelnepal">➤</a><a class="soc" aria-label="Email" href="mailto:novareelaistudio@gmail.com">✉</a><a class="soc" aria-label="TikTok" href="https://www.tiktok.com/@novareelnepal">♪</a><a class="soc" aria-label="GitHub" href="https://github.com/novareelnepal">GH</a></div><p><a href="mailto:novareelaistudio@gmail.com">novareelaistudio@gmail.com</a> · <a href="https://t.me/novareelnepal">Telegram @novareelnepal</a> · <a href="https://www.instagram.com/novareel.nepal/">Instagram</a></p>
 </div></footer>
 
 <script>
@@ -686,6 +721,15 @@ const NR_PACKAGES=[
  {id:"shorts-setup",name:"YouTube Shorts channel setup",usd:59,nprFixed:5000,adv:"50% advance",detail:"Channel face, banner, about and a Shorts plan with hooks, in your own Google account, in 5 days. No views or monetisation guarantee."},
  {id:"shorts-3",name:"YouTube Shorts setup + first 3 Shorts",usd:119,nprFixed:9500,adv:"50% advance",detail:"Channel setup plus your first three Shorts in one style, AI disclosure on where AI is used. No views or monetisation guarantee."},
  {id:"maps-help",name:"Google Maps profile help — your real shop",usd:45,nprFixed:3500,adv:"Confirmed in writing",detail:"Photos, hours, menu, posts and the details customers check, in your own account, in 3 days. No fake address or reviews; Google verification stays in your hands."},
+ {id:"qr-menu",name:"Mini — QR Menu Ready, phone menu + table QR card",usd:49,nprFixed:3500,adv:"50% advance",detail:"Phone menu page for up to 25 items, filled with your dishes and prices, plus a print-ready table QR card, in 3 days, one revision. New in the studio, so your menu sample comes first. Not a POS, ordering app or payment system; printing is yours."},
+ {id:"opening-week",name:"Mini — Opening Week film, poster and story",usd:59,nprFixed:4500,adv:"50% advance",detail:"One opening film from our concept film or your photos, one poster, one story, captions and posting order, in 3 days, one revision. Tell us your opening date — if it is too close to do properly, we say so before money moves."},
+ {id:"hiring-kit",name:"Mini — Hiring Kit film and poster",usd:45,nprFixed:3500,adv:"50% advance",detail:"One hiring film, one poster, caption and six questions to ask, in 48 hours, one revision. Your real job, pay and terms only; who applies is never guaranteed."},
+ {id:"kind-words",name:"Mini — Kind Words, real reviews into films",usd:45,nprFixed:3500,adv:"50% advance",detail:"Two short films and three posts from your real reviews, in 3 days, one revision. With permission only, never invented or rewritten; no permission, no name."},
+ {id:"three-hooks",name:"Mini — Three Hooks for one offer",usd:45,nprFixed:3500,adv:"50% advance",detail:"Three opening seconds for one true offer, three covers, three captions and a one-page guide to judging them, in 3 days, one revision. We make the creative; your ad account and spend stay yours, results never guaranteed."},
+ {id:"five-clips",name:"Mini — Five Clips from one long video",usd:89,nprFixed:7500,adv:"50% advance",detail:"One video up to 30 minutes into five captioned clips with titles and covers, in 4 days, one revision. Sample clip first. This price needs your timestamps, transcript or chosen moments."},
+ {id:"order-form",name:"Mini — Order or booking request form",usd:59,nprFixed:4500,adv:"50% advance",detail:"Form page, every request emailed to you, thank-you page and QR/link card, in 3–5 days, one revision. A request form, not card checkout or auto-confirmation — you confirm each order yourself."},
+ {id:"everywhere",name:"Mini add-on — One Reel, Everywhere",usd:15,nprFixed:1200,adv:"Confirmed in writing",detail:"One finished reel fitted for Facebook, Instagram, TikTok and Shorts, plus one square or wide version, cover and title checked, in 24 hours. Fitting only, not a new scene or voice."},
+ {id:"restaurant-ready",name:"Restaurant Ready — pack + QR menu + Google Maps",usd:319,nprFixed:18000,adv:"50% advance",detail:"Abroad: Season Pack, QR Menu Ready and Google Maps help in one setup. Nepal NPR 18,000: Business Starter, QR menu and Maps. Sample first, every date in writing, one revision round per part. Real shop and real reviews only; no sales guarantee."},
  {id:"small",name:"One small job / design / digital product",ask:true,adv:"Confirmed in writing",detail:"Tell us in notes: one reel, posters, menu, logo, Page setup, calendar, hooks, or poster pack. Exact price from the list above, confirmed before any payment."},
  {id:"sample",name:"Sample first — help me choose",ask:true,adv:"No payment now",detail:"Send your business name and one thing you are proud of. We show the standard first, then you decide."}
 ];
