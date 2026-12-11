@@ -20,9 +20,9 @@ a{color:var(--lgold)}
 a:focus-visible,video:focus-visible{outline:2px solid var(--lgold);outline-offset:3px}
 .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
 header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(12,11,10,.94);z-index:5}
-.bar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--cream);font-family:var(--serif);letter-spacing:.3em;font-size:14px}
-.brand img{width:38px;height:38px;border-radius:50%}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:18px;padding-bottom:18px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:15px;text-decoration:none;color:var(--cream);font-family:var(--serif);letter-spacing:.24em;font-size:20px;font-weight:600;white-space:nowrap}
+.brand img{width:58px;height:58px;border-radius:50%;box-shadow:0 0 0 1px rgba(226,196,124,.45),0 8px 22px rgba(0,0,0,.55)}
 nav{display:flex;gap:18px;flex-wrap:wrap}
 nav a{color:var(--dim);text-decoration:none;font-size:13.5px;letter-spacing:.08em;text-transform:uppercase}
 nav a:hover{color:var(--lgold)}
@@ -43,7 +43,7 @@ h1 em{font-style:italic;color:var(--lgold)}
 .film .frame{border:1px solid var(--dGold);padding:10px;background:#100E0C}
 .film video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#000}
 .film figcaption{font-size:12.5px;color:var(--muted);margin-top:14px;line-height:1.6;text-align:center}
-section{scroll-margin-top:70px;padding:82px 0;border-top:1px solid var(--line)}
+section{scroll-margin-top:96px;padding:82px 0;border-top:1px solid var(--line)}
 h2{font-family:var(--serif);font-weight:400;font-size:clamp(30px,5vw,44px);line-height:1.2;margin:14px 0 12px}
 .sub{color:var(--dim);max-width:700px;margin-bottom:46px}
 h3{font-size:18.5px;line-height:1.45;font-weight:600}
@@ -146,12 +146,76 @@ h2{letter-spacing:.01em}.kicker{display:flex;align-items:center;gap:14px}.kicker
 .summary .amt{font-family:var(--serif);font-size:34px;color:var(--lgold);line-height:1.2}
 .summary p{color:var(--dim);font-size:14px;margin-top:12px}
 .summary hr{border:0;border-top:1px solid var(--line);margin:20px 0}
+
+/* v6 pay + bigger brand */
+@media(max-width:700px){.bar{padding-top:14px;padding-bottom:14px;gap:11px}.brand{font-size:17px;letter-spacing:.18em;gap:12px}.brand img{width:50px;height:50px}section{scroll-margin-top:120px}}
+.paygrid{display:grid;gap:20px;margin-top:34px}
+@media(min-width:820px){.paygrid{grid-template-columns:repeat(3,1fr)}}
+.paycard{border:1px solid var(--dGold);padding:28px 24px;background:linear-gradient(155deg,#1A1611,#100E0C 60%,#16120E);box-shadow:0 16px 38px rgba(0,0,0,.42);display:flex;flex-direction:column;gap:12px}
+.paylogo{background:#F6EFE2;min-height:76px;display:flex;align-items:center;justify-content:center;gap:9px;padding:14px;text-align:center}
+.paylogo .khalti{color:#D71920;font:800 34px/1 var(--sans);letter-spacing:-.04em}
+.paylogo .esewa{color:#2B2B2B;font:400 34px/1 var(--serif)}
+.paylogo .esewa b{background:#60BB46;color:white;border-radius:50%;display:inline-flex;width:38px;height:38px;align-items:center;justify-content:center;font:italic 700 27px var(--serif);margin-right:4px}
+.paylogo .bank{color:#171717;font:700 21px/1.15 var(--sans)}
+.paylogo .diamond{width:34px;height:34px;background:#F5B301;transform:rotate(45deg);display:inline-block;flex:0 0 auto;box-shadow:inset 0 0 0 2px rgba(0,0,0,.08)}
+.paycard h3{font-family:var(--serif);font-size:25px;font-weight:400}
+.paycard p{color:var(--dim);font-size:15px}
+.paycard .who{color:var(--lgold);font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.paycard .btn{margin-top:auto;text-align:center;padding:12px 16px}
+.payflow{display:grid;gap:12px;margin:34px 0}
+@media(min-width:820px){.payflow{grid-template-columns:repeat(5,1fr)}}
+.payflow div{border-top:1px solid var(--gold);padding:16px 4px;color:var(--dim);font-size:14.5px}
+.payflow b{display:block;color:var(--lgold);font-family:var(--serif);font-size:22px;font-weight:400}
+.paywarn{border:1px solid var(--dGold);background:rgba(198,160,84,.07);padding:24px 26px;color:var(--dim)}
+.paywarn strong{color:var(--cream)}
+
+/* v6 light luxury — white, black, gold (Mia, 11 Dec) */
+:root{--black:#FFFFFF;--card:#FFFFFF;--cream:#12100D;--dim:#3C372F;--muted:#6A6153;--gold:#A87F33;--lgold:#7E5E18;--dGold:#C6A054;--line:rgba(24,20,14,.15)}
+body{background:radial-gradient(900px 520px at 82% -80px,rgba(198,160,84,.18),transparent 62%),radial-gradient(700px 500px at -10% 38%,rgba(198,160,84,.10),transparent 60%),#FFFEFA;color:#12100D}
+header{background:rgba(10,9,8,.97);border-bottom:2px solid var(--dGold)}
+header .brand{color:#F8F1E2}
+header nav a{color:#E9DFCB} header nav a:hover{color:#E2C47C}
+header .curwrap label{color:#CFC4B0}
+header #currency{background-color:#171410;color:#E2C47C;border-color:#8A6F38}
+.card,.sample,.paycard{background:linear-gradient(155deg,#FFFFFF,#FBF7EE 65%,#FFFFFF);box-shadow:0 14px 34px rgba(60,45,18,.10)}
+@media(hover:hover) and (pointer:fine){.card:hover,.sample:hover{box-shadow:18px 28px 50px rgba(60,45,18,.16),0 0 30px rgba(198,160,84,.12);border-color:rgba(168,127,51,.55)}}
+.sample img{background:#11100E}
+.soc{background:linear-gradient(145deg,#FFFFFF,#F4ECDA);color:#7E5E18;box-shadow:0 7px 16px rgba(60,45,18,.12)}
+header .soc,footer .soc{background:linear-gradient(145deg,#1E1A14,#100E0C);color:#E2C47C}
+.handle{background:#FFFFFF;box-shadow:0 8px 20px rgba(60,45,18,.06)}
+.oform input,.oform select,.oform textarea{background:#FFFFFF;color:#12100D;border-color:rgba(24,20,14,.25)}
+.summary{background:linear-gradient(155deg,#FFFCF4,#F6EFE2);box-shadow:0 16px 36px rgba(60,45,18,.12)}
+.paylogo{background:#FFFFFF;border:1px solid rgba(24,20,14,.10)}
+.paywarn,.curnote,.honest{background:rgba(198,160,84,.10)}
+.btn{background:#12100D;color:#F3D98F;border-color:#12100D}
+.btn.ghost{background:transparent;color:#7E5E18;border-color:#A87F33}
+.film .frame{box-shadow:28px 38px 70px rgba(45,34,14,.35),0 0 0 1px rgba(168,127,51,.35)}
+footer{background:#0C0B0A;color:#CFC4B0;border-top:2px solid var(--dGold)}
+footer .b{color:#F8F1E2} footer a{color:#E2C47C}
+.contact img.logo,.summary img{box-shadow:0 0 0 1px rgba(168,127,51,.5),0 10px 24px rgba(60,45,18,.18)}
+
+/* v6 luxury gallery founder */
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:36px}
+@media(min-width:820px){.gallery{grid-template-columns:repeat(3,1fr);gap:22px}}
+.gallery figure{background:#fff;border:1px solid rgba(168,127,51,.35);padding:8px;box-shadow:0 18px 40px rgba(60,45,18,.13)}
+.gallery img{display:block;width:100%;aspect-ratio:9/13;object-fit:cover}
+.gallery figcaption{padding:13px 6px 6px;font-family:var(--serif);font-size:19px}
+.gallery small{display:block;font-family:var(--sans);color:var(--muted);font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin-top:2px}
+.founder{display:grid;gap:38px;align-items:center}
+@media(min-width:820px){.founder{grid-template-columns:.72fr 1.28fr}}
+.founder .portrait{padding:10px;background:#12100D;border:1px solid var(--dGold);box-shadow:24px 30px 60px rgba(60,45,18,.24)}
+.founder .portrait img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.promise{display:grid;gap:16px;margin-top:34px}
+@media(min-width:820px){.promise{grid-template-columns:repeat(4,1fr)}}
+.promise div{border-top:2px solid var(--dGold);padding-top:16px;color:var(--dim);font-size:14.5px}
+.promise b{display:block;color:#12100D;font-family:var(--serif);font-size:21px;font-weight:400;margin-bottom:5px}
+.signature{font-family:var(--serif);font-style:italic;font-size:24px;color:#7E5E18;margin-top:22px}
 </style>
 </head>
 <body>
 <header><div class="wrap bar">
 <a class="brand" href="#top"><img src="assets/logo.png" alt="">NOVA REEL</a>
-<nav aria-label="Main"><a href="#work">Work</a><a href="#services">Services</a><a href="#niches">Who we help</a><a href="#samples">Sample</a><a href="#prices">Prices</a><a href="#how">How</a><a href="#order">Order</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav><div class="curwrap"><label for="currency">Currency</label><select id="currency" aria-label="Choose your currency"></select></div><div class="socials head-soc"><a class="soc" aria-label="Facebook" href="https://www.facebook.com/profile.php?id=61597169623045">f</a><a class="soc" aria-label="Instagram" href="https://www.instagram.com/novareel.nepal/">◎</a><a class="soc" aria-label="Telegram" href="https://t.me/novareelnepal">➤</a><a class="soc" aria-label="Email" href="mailto:novareelaistudio@gmail.com">✉</a></div>
+<nav aria-label="Main"><a href="#work">Work</a><a href="#services">Services</a><a href="#niches">Who we help</a><a href="#samples">Sample</a><a href="#prices">Prices</a><a href="#how">How</a><a href="#order">Order</a><a href="#pay">Pay</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav><div class="curwrap"><label for="currency">Currency</label><select id="currency" aria-label="Choose your currency"></select></div><div class="socials head-soc"><a class="soc" aria-label="Facebook" href="https://www.facebook.com/profile.php?id=61597169623045">f</a><a class="soc" aria-label="Instagram" href="https://www.instagram.com/novareel.nepal/">◎</a><a class="soc" aria-label="Telegram" href="https://t.me/novareelnepal">➤</a><a class="soc" aria-label="Email" href="mailto:novareelaistudio@gmail.com">✉</a></div>
 </div></header>
 <main id="top">
 <div class="wrap hero">
@@ -223,6 +287,14 @@ h2{letter-spacing:.01em}.kicker{display:flex;align-items:center;gap:14px}.kicker
 <article class="sample"><img src="assets/sample-menu.jpg" alt="Nova Reel sample menu design with placeholder prices" loading="lazy"><div class="meta"><h3>Menu style</h3><p>Placeholder dishes and prices, labelled on the page.</p></div></article>
 <article class="sample"><img src="assets/sample-before-after.jpg" alt="Simulated before and after photo treatment sample" loading="lazy"><div class="meta"><h3>Photo treatment</h3><p>Simulated “before” from our own image — not a client photo, and no promise your darkest photo improves this much.</p></div></article>
 </div>
+</div></section>
+
+<section id="gallery"><div class="wrap">
+<p class="kicker">The gallery · concept covers</p><h2>Quiet luxury, made for your trade.</h2>
+<p class="sub">Design concepts from our own sample library — not client work, and we say so plainly. Your finished film is made with your name, your offers, your photos or footage, and the voice your customers know.</p>
+<div class="gallery">
+<figure><img src="assets/niche-cafe.jpg" alt="Nova Reel Cafés & coffee concept cover" loading="lazy"><figcaption>Cafés & coffee<small>Concept · Nova Reel</small></figcaption></figure><figure><img src="assets/niche-salon.jpg" alt="Nova Reel Salons & beauty concept cover" loading="lazy"><figcaption>Salons & beauty<small>Concept · Nova Reel</small></figcaption></figure><figure><img src="assets/niche-gym.jpg" alt="Nova Reel Gyms & fitness concept cover" loading="lazy"><figcaption>Gyms & fitness<small>Concept · Nova Reel</small></figcaption></figure><figure><img src="assets/niche-hotel.jpg" alt="Nova Reel Hotels & stays concept cover" loading="lazy"><figcaption>Hotels & stays<small>Concept · Nova Reel</small></figcaption></figure><figure><img src="assets/niche-detailing.jpg" alt="Nova Reel Car detailing concept cover" loading="lazy"><figcaption>Car detailing<small>Concept · Nova Reel</small></figcaption></figure><figure><img src="assets/niche-clothing.jpg" alt="Nova Reel Clothing & boutiques concept cover" loading="lazy"><figcaption>Clothing & boutiques<small>Concept · Nova Reel</small></figcaption></figure>
+</div><div class="cta"><a class="btn" href="#order">Ask for your sample</a><a class="btn ghost" href="#samples">Watch the film standard</a></div>
 </div></section>
 
 <section id="prices"><div class="wrap">
@@ -332,6 +404,43 @@ h2{letter-spacing:.01em}.kicker{display:flex;align-items:center;gap:14px}.kicker
 </aside>
 </div></div></section>
 
+<section id="pay"><div class="wrap">
+<p class="kicker">Pay · Nepal &amp; worldwide</p><h2>Payment, all in one place.</h2>
+<p class="sub">Choose your package first. We confirm the work and dates, then send your Nova Reel invoice with the exact amount and your private payment QR or details. Scan, pay the agreed advance, and send us the screenshot with your order reference.</p>
+<div class="payflow"><div><b>1</b>Order your package</div><div><b>2</b>Invoice with order reference</div><div><b>3</b>Pay the agreed advance</div><div><b>4</b>Send the payment screenshot</div><div><b>5</b>Work starts</div></div>
+<h3 class="big">Nepal bata · scan garera tirnus</h3>
+<div class="paygrid">
+<article class="paycard"><div class="paylogo" aria-label="Khalti"><span class="khalti">khalti</span></div><p class="who">Nepal · QR payment</p><h3>Khalti</h3><p>Your invoice carries our Khalti QR. Open Khalti, scan it, enter only the invoice amount, and check the name shows <strong>Ranjan Dhakal</strong> before you confirm.</p><a class="btn ghost" href="#order">Order first ✦</a></article>
+<article class="paycard"><div class="paylogo" aria-label="eSewa"><span class="esewa"><b>e</b>Sewa</span></div><p class="who">Nepal · QR payment</p><h3>eSewa</h3><p>Your invoice carries our eSewa QR. Open eSewa, scan it, enter only the invoice amount, and check the name shows <strong>Ranjan Dhakal</strong> before you confirm.</p><a class="btn ghost" href="#order">Order first ✦</a></article>
+<article class="paycard"><div class="paylogo" aria-label="Siddhartha Bank"><span class="diamond" aria-hidden="true"></span><span class="bank">Siddhartha<br>Bank</span></div><p class="who">Nepal · Bank QR</p><h3>Siddhartha Bank</h3><p>Prefer your banking app? Your invoice carries our Siddhartha Bank QR. Scan it, enter only the invoice amount, and check the name shows <strong>Ranjan Dhakal</strong>.</p><a class="btn ghost" href="#order">Order first ✦</a></article>
+</div>
+<h3 class="big" style="margin-top:54px">From another country</h3>
+<div class="paygrid">
+<article class="paycard"><p class="who">Worldwide · USD</p><h3>Wise</h3><p>USD transfer details are provided privately on your invoice — never published here. Use your order reference as the payment note where your bank allows it.</p></article>
+<article class="paycard"><p class="who">Card · confirm first</p><h3>Card link</h3><p>Ask us before you plan on card. The Khalti Stripe service showed “not available” when we checked on 11 December 2026, so we will only send a card link when it is actually working — no dead Pay button.</p></article>
+<article class="paycard"><p class="who">Larger work</p><h3>Bank transfer</h3><p>For larger packages, bank details and the exact invoice currency are confirmed in writing first. Clean final files follow cleared payment, as written on the invoice.</p></article>
+</div>
+<div class="paywarn" style="margin-top:34px"><strong>Please pay only after your invoice and order reference.</strong> The receiving name must show Ranjan Dhakal. Nova Reel will never ask for your PIN, OTP, password or card number — if anyone does, stop and message us. Payment QRs and account details are sent privately with the invoice, not published on this public page.</div>
+<div class="cta"><a class="btn" href="#order">Choose a package</a><a class="btn ghost" href="https://t.me/novareelnepal" target="_blank" rel="noopener">Send screenshot on Telegram</a><a class="btn ghost" href="mailto:novareelaistudio@gmail.com?subject=Nova%20Reel%20payment%20screenshot&body=Hello%20Nova%20Reel%2C%0A%0AOrder%20reference%3A%0APayment%20method%3A%0AAmount%3A%0A%0APlease%20attach%20the%20payment%20screenshot.%0A">Email the screenshot</a></div>
+</div></section>
+
+<section id="studio"><div class="wrap">
+<p class="kicker">Why Nova Reel · the studio</p><h2>One studio. One standard. Your name first.</h2>
+<div class="founder" style="margin-top:40px">
+<div class="portrait"><img src="assets/founder-ranjan.jpg" alt="Ranjan Dhakal, founder of Nova Reel"></div>
+<div><h3 style="font-family:var(--serif);font-size:32px;font-weight:400">Ranjan Dhakal</h3>
+<p class="who" style="color:#7E5E18;letter-spacing:.16em;text-transform:uppercase;font-size:12px;margin:8px 0 18px">Founder · Nova Reel, Nepal to the world</p>
+<p style="color:var(--dim)">Nova Reel is a new, independent studio — and we will not pretend otherwise. No invented clients, no borrowed testimonials, no numbers we have not earned. What we offer instead is the work itself: see the film standard, ask for a sample with your own business name, read the price in writing, and decide after you have seen it.</p>
+<p style="color:var(--dim);margin-top:14px">Australian, British, American or Canadian English narration, captions in the language your order needs, and every date confirmed before payment. You speak to the studio, not a call centre.</p>
+<p class="signature">— Ranjan</p></div></div>
+<div class="promise">
+<div><b>Sample first</b>Judge the standard with your own name before a pack.</div>
+<div><b>48 hours</b>First reel on packs, with the full date written on the invoice.</div>
+<div><b>Open prices</b>Your currency on the page, exact invoice amount before payment.</div>
+<div><b>Honestly AI</b>AI label on, your footage always yours, no sales or views guarantee.</div>
+</div>
+</div></section>
+
 <section id="faq"><div class="wrap">
 <p class="kicker">Questions, answered plainly</p><h2>Before you ask</h2>
 <div class="steps">
@@ -339,7 +448,7 @@ h2{letter-spacing:.01em}.kicker{display:flex;align-items:center;gap:14px}.kicker
 <div class="step"><div class="num">✦</div><div><h3>Is it AI?</h3><p>Openly, yes — AI-made and design-made, with the platform AI label on. Your real photos and footage stay yours, and we never present a sample as your real shop or food.</p></div></div>
 <div class="step"><div class="num">✦</div><div><h3>What do you need from me?</h3><p>Your business name, city, logo if you have one, prices or offers, and any photos or phone video. Ten minutes of your time, not a production day.</p></div></div>
 <div class="step"><div class="num">✦</div><div><h3>How fast?</h3><p>First reel within 48 hours on packs. Trial in 6 days, Starter in 8 days, dates written on the invoice first.</p></div></div>
-<div class="step"><div class="num">✦</div><div><h3>How do I pay from another country?</h3><p>A secure card link or bank transfer — we confirm the exact route with your invoice before you pay anything. In Nepal: eSewa or bank. Packs are 50% advance, 50% on delivery.</p></div></div>
+<div class="step"><div class="num">✦</div><div><h3>How do I pay from another country?</h3><p>Wise USD or bank transfer, with details privately on your invoice; a card link only when the Khalti Stripe service is actually working. In Nepal: Khalti, eSewa or Siddhartha Bank QR on your invoice. Packs are 50% advance, 50% on delivery.</p></div></div>
 <div class="step"><div class="num">✦</div><div><h3>Will this guarantee sales or viral views?</h3><p>No honest studio can promise that. We promise premium work, on the agreed date, that shows your business at its best.</p></div></div>
 <div class="step"><div class="num">✦</div><div><h3>Can you edit my own videos every week?</h3><p>Yes — editing-only plans for businesses, creators and agency overflow are in the price list above.</p></div></div>
 </div></div></section>
